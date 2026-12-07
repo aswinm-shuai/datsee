@@ -251,7 +251,7 @@ section{padding:72px 0}
 <h2>Your Data Has More to Tell.</h2>
 <p class="lead">Let’s explore what your business data can reveal and turn those insights into better decisions.</p>
 <!-- TODO: replace with official contact channel -->
-<a class="btn btn-p" href="mailto:datsee">Let’s Talk About Your Data</a>
+<a class="btn btn-p" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=datseeanalytic%40gmail.com" onclick="return openEmailCompose(event)">Let’s Talk About Your Data</a>
 <p class="micro">Have a business challenge? We’d love to hear about it.</p>
 </div></section>
 </main>
@@ -260,7 +260,7 @@ section{padding:72px 0}
 <div class="fg">
 <div><div class="logo">DAT<i style="color:#6C95FF;font-style:normal">SEE</i></div><p style="margin-top:10px;color:#F7F9FC;font-weight:600">See Beyond Data.</p><p style="margin-top:6px">Your flexible external data analytics partner.</p></div>
 <div><h4>Navigate</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#approach">Our Approach</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#contact">Contact</a></li></ul></div>
-<div><h4>Contact</h4><ul><li>datseeanalytic@gmail.com</li><li>WhatsApp — 081328870658</li><li>Instagram — datsee.co</li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=datseeanalytic%40gmail.com" onclick="return openEmailCompose(event)">datseeanalytic@gmail.com</a></li><li><a href="https://wa.me/6281328870658">WhatsApp — 081328870658</a></li><li><a href="https://www.instagram.com/datsee.co?evlk=MXBkYzIzMzF3emkxeg==" rel="noopener noreferrer">Instagram — datsee.co</a></li></ul></div>
 </div>
 <div class="cp">© 2026 DATSEE. All Rights Reserved.</div>
 </div></footer>
@@ -273,6 +273,13 @@ const portfolioProjects=[
 ];
 const portfolioPreview='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%200%20640%20360%22%3E%3Crect width=%22640%22 height=%22360%22 fill=%22%23EDF2FF%22/%3E%3C/svg%3E';
 const $=id=>document.getElementById(id);
+function openEmailCompose(event){
+event.preventDefault();
+const compose=window.open(event.currentTarget.href,'_blank');
+if(compose)compose.opener=null;
+else window.location.href='mailto:datseeanalytic@gmail.com';
+return false;
+}
 const ic={
 a:'<path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="17" r="3"/>',
 b:'<path d="M3 20h18M6 16V9M11 16V5M16 16v-5M21 16V8"/>',
